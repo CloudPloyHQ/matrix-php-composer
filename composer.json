@@ -1,0 +1,14 @@
+{
+    "name": "cloudploy/matrix-php-composer",
+    "description": "CloudPloy deploy-matrix fixture: plain PHP with Composer",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
